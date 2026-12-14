@@ -8,10 +8,10 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-brightgreen)](https://github.com/juejijianghuaa/CoDock-Release/releases)
 
 <p align="center">
-  <b>一个界面，聚合 12 个主流 Coding Agent</b><br/>
-  Claude Code · Codex · Gemini CLI · Antigravity (agy) · Grok · Pi · Opencode · CodeBuddy · Cline · Qoder · DeepSeek Harness (dsh) · Kimi Code (kimi)
+  <b>一个界面，聚合 13 个主流 Coding Agent</b><br/>
+  Claude Code · Codex · Gemini CLI · Antigravity (agy) · Grok · Pi · Opencode · CodeBuddy · Cline · Qoder · DeepSeek Harness (dsh) · Kimi Code (kimi) · DevEco Code
 </p>
-<img width="2304" height="1237" alt="ScreenShot_2026-10-26_174836_700@2x" src="https://github.com/user-attachments/assets/28f81372-677d-42d8-92e3-c00f5c2f3598" />
+<img width="1728" alt="CoDock：四个 Agent 会话在后台同时运行，跑完的 Tab 亮未读点" src="https://raw.githubusercontent.com/juejijianghuaa/CoDock-Release/main/assets/demo.webp" />
 </div>
 
 ---
@@ -23,11 +23,13 @@ https://github.com/user-attachments/assets/5a99409f-7baf-4bfc-9b05-f8c9738e621e
 
 
 **CoDock** 是一个面向专业开发者的本地 Coding Agent 桌面工作台与终端控制台：
-- **多 Agent 并行执行**：支持在一个窗口内多 Tab 运行 Claude Code、Codex、Gemini CLI、Antigravity (agy)、Grok、Pi、Opencode、CodeBuddy、Cline、Qoder、Dsh、Kimi Code 等 12 家主流 Agent，告别杂乱的独立黑窗口。
+- **多 Agent 并行执行**：支持在一个窗口内多 Tab 运行 Claude Code、Codex、Gemini CLI、Antigravity (agy)、Grok、Pi、Opencode、CodeBuddy、Cline、Qoder、Dsh、Kimi Code、DevEco Code 等 13 家主流 Agent，告别杂乱的独立黑窗口。
 - **跨会话接力（Session Continuity Relay）**：历史会话一键提取前序任务目标、改动文件和最终结论，生成结构化 Prompt，自由换用新 Agent 无缝接力推进（彻底解决“额度用尽或换个 Agent 接着干”的断层痛点）。
 - **内置 CoDock MCP 服务（跨 Agent 历史感知与同伴协同）**：单端点 Streamable HTTP (`http://localhost:9527/mcp`) 与 stdio 模式，支持外部 Agent 跨端检索 CoDock 历史、调阅完整会话记录、以及感知并读取正在运行的同伴 Tab 终端输出。
 - **独立 Git Worktree 任务并行**：在仓库旁一键开辟独立 worktree 与分支跑任务，多个会话互不踩未提交改动与 build 产物；起点分支可自选（支持搜索、本地/远程分组与一键拉取），远程分支只当起点、不会被 checkout。
 - **会话正文全文搜索与记录浏览**：内置 SQLite FTS5 全文索引，直接索引所有历史对话正文与代码片段，毫秒级检索定位消息锚点；会话记录支持整篇翻阅，工具调用、返回结果与模型的思考过程可分别折叠展开，支持会话内二次搜索。
+- **定时任务**：按项目设定一次性、每天、每周、固定间隔或 Cron 表达式的任务，到点自动新开或续接会话，等 CLI 就绪后再投递提示词（就绪不了直接记失败，不硬发、不代答权限确认）；支持错过补跑、运行记录与立即运行。
+- **侧栏分区与智能分组**：置顶 / 最近 / 自定义分组 / 项目四个可折叠分区；智能分组按关键词、目录、Agent、时间自动归组，搜索支持空格（且）、`OR`、`"词组"` 与 `-排除` 语法。
 - **整篇导出为 Markdown**：整场会话可导出成一份 Markdown。「阅读版」只保留你和助手的正文，思考与工具调用一律剥掉，直接可读；「完整版」保留思考与工具调用的折叠块。
 - **全历史与用量看板**：本地直接解析各 Agent 的原生日志与 SQLite/JSONL 数据，聚合按项目、模型、日期的 Token 用量与成本统计。
 - **专为 Coding 打造的终端增强**：基于 xterm.js 与原生 ConPTY 封装，支持滚轮穿透、图片快速粘贴、拖拽文件注入绝对路径、全局快捷键呼出。
