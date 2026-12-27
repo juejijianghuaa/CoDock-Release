@@ -23,7 +23,7 @@ https://github.com/user-attachments/assets/5a99409f-7baf-4bfc-9b05-f8c9738e621e
 
 
 **CoDock** 是一个面向专业开发者的本地 Coding Agent 桌面工作台与终端控制台：
-- **Bot 与应用 Bot（随身 AI 工作台）**：把常用 Agent、项目目录与指令存成 **Bot**，点一下续接主对话、管理多条对话或交给定时任务自动跑；通过 **Telegram、飞书、个人微信 ClawBot、Discord、Slack** 主动出站直连（**本机零开放端口**），支持 `@名称` / `@序号` 临时指定 Bot、`/new` 新开主对话、**TG / 飞书 / 微信图片与全类型文件接收**，以及 **Telegram 4 档群聊策略**（仅私聊 / 仅绑定本人 / 指定群组 / 开放，兼容群匿名管理员）。
+- **Bot 与应用 Bot（随身 AI 工作台）**：把常用 Agent、项目目录与指令存成 **Bot**，点一下续接主对话、管理多条对话或交给定时任务自动跑；通过 **Telegram、飞书、个人微信 ClawBot、Discord、Slack** 主动出站直连（**本机零开放端口**），支持 `@名称` / `@序号` 临时指定 Bot、`/new` 新开主对话、**TG / 飞书 / 微信 / Discord / Slack 五大渠道图片与全类型文件接收**，以及 **Telegram 4 档群聊策略**（仅私聊 / 仅绑定本人 / 指定群组 / 开放，兼容群匿名管理员）。
 - **多 Agent 并行执行**：支持在一个窗口内多 Tab 运行 Claude Code、Codex、Gemini CLI、Antigravity (agy)、Grok、Pi、Opencode、CodeBuddy、Cline、Qoder、Dsh、Kimi Code、DevEco Code、oh-my-pi、豆包 CLI 等 15 家主流 Agent，告别杂乱的独立黑窗口。
 - **CLI 原生 Hook 实时回传**：已接入 **Claude Code**、**Codex** 与 **Antigravity (`agy`)** 生命周期 hook，实时感知回合开始 / 结束 / 等待审批，聊天应用答复即时推回。
 - **跨会话接力（Session Continuity Relay）**：历史会话一键提取前序任务目标、改动文件和最终结论，生成结构化 Prompt，自由换用新 Agent 无缝接力推进（彻底解决“额度用尽或换个 Agent 接着干”的断层痛点）。
