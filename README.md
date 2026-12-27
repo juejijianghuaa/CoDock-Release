@@ -8,8 +8,8 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-brightgreen)](https://github.com/juejijianghuaa/CoDock-Release/releases)
 
 <p align="center">
-  <b>一个界面，聚合 13 个主流 Coding Agent</b><br/>
-  Claude Code · Codex · Gemini CLI · Antigravity (agy) · Grok · Pi · Opencode · CodeBuddy · Cline · Qoder · DeepSeek Harness (dsh) · Kimi Code (kimi) · DevEco Code
+  <b>一个界面，聚合 15 个主流 Coding Agent · 内置多渠道随身 Bot</b><br/>
+  Claude Code · Codex · Gemini CLI · Antigravity (agy) · Grok · Pi · Opencode · CodeBuddy · Cline · Qoder · DeepSeek Harness (dsh) · Kimi Code (kimi) · DevEco Code · oh-my-pi · 豆包 CLI
 </p>
 <img width="1728" alt="CoDock：四个 Agent 会话在后台同时运行，跑完的 Tab 亮未读点" src="https://raw.githubusercontent.com/juejijianghuaa/CoDock-Release/main/assets/demo.webp" />
 </div>
@@ -23,7 +23,9 @@ https://github.com/user-attachments/assets/5a99409f-7baf-4bfc-9b05-f8c9738e621e
 
 
 **CoDock** 是一个面向专业开发者的本地 Coding Agent 桌面工作台与终端控制台：
-- **多 Agent 并行执行**：支持在一个窗口内多 Tab 运行 Claude Code、Codex、Gemini CLI、Antigravity (agy)、Grok、Pi、Opencode、CodeBuddy、Cline、Qoder、Dsh、Kimi Code、DevEco Code 等 13 家主流 Agent，告别杂乱的独立黑窗口。
+- **Bot 与应用 Bot（随身 AI 工作台）**：把常用 Agent、项目目录与指令存成 **Bot**，点一下续接主对话、管理多条对话或交给定时任务自动跑；通过 **Telegram、飞书、个人微信 ClawBot、Discord、Slack** 主动出站直连（**本机零开放端口**），支持 `@名称` / `@序号` 临时指定 Bot、`/new` 新开主对话、**TG / 飞书 / 微信图片与全类型文件接收**，以及 **Telegram 4 档群聊策略**（仅私聊 / 仅绑定本人 / 指定群组 / 开放，兼容群匿名管理员）。
+- **多 Agent 并行执行**：支持在一个窗口内多 Tab 运行 Claude Code、Codex、Gemini CLI、Antigravity (agy)、Grok、Pi、Opencode、CodeBuddy、Cline、Qoder、Dsh、Kimi Code、DevEco Code、oh-my-pi、豆包 CLI 等 15 家主流 Agent，告别杂乱的独立黑窗口。
+- **CLI 原生 Hook 实时回传**：已接入 **Claude Code**、**Codex** 与 **Antigravity (`agy`)** 生命周期 hook，实时感知回合开始 / 结束 / 等待审批，聊天应用答复即时推回。
 - **跨会话接力（Session Continuity Relay）**：历史会话一键提取前序任务目标、改动文件和最终结论，生成结构化 Prompt，自由换用新 Agent 无缝接力推进（彻底解决“额度用尽或换个 Agent 接着干”的断层痛点）。
 - **内置 CoDock MCP 服务（跨 Agent 历史感知与同伴协同）**：单端点 Streamable HTTP (`http://localhost:9527/mcp`) 与 stdio 模式，支持外部 Agent 跨端检索 CoDock 历史、调阅完整会话记录、以及感知并读取正在运行的同伴 Tab 终端输出。
 - **独立 Git Worktree 任务并行**：在仓库旁一键开辟独立 worktree 与分支跑任务，多个会话互不踩未提交改动与 build 产物；起点分支可自选（支持搜索、本地/远程分组与一键拉取），远程分支只当起点、不会被 checkout。
